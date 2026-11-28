@@ -26,8 +26,6 @@ export npm_config_cache="$XDG_CACHE_HOME/npm"
 export CUDA_CACHE_PATH="$XDG_CACHE_HOME/nv"
 export DOCKER_CONFIG="$XDG_CONFIG_HOME/docker"
 export ANDROID_USER_HOME="$XDG_DATA_HOME/android"
-export XMAKE_GLOBALDIR="$XDG_DATA_HOME/xmake"
-export WGETRC="$XDG_CONFIG_HOME/wgetrc"
 
 export HISTFILE="$XDG_DATA_HOME/history"
 HISTSIZE=1000
