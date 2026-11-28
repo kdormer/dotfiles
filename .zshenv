@@ -25,7 +25,6 @@ export NLTK_DATA="$XDG_DATA_HOME/nltk_data"
 export npm_config_cache="$XDG_CACHE_HOME/npm"
 export CUDA_CACHE_PATH="$XDG_CACHE_HOME/nv"
 export DOCKER_CONFIG="$XDG_CONFIG_HOME/docker"
-export ANDROID_USER_HOME="$XDG_DATA_HOME/android"
 
 export HISTFILE="$XDG_DATA_HOME/history"
 HISTSIZE=1000
