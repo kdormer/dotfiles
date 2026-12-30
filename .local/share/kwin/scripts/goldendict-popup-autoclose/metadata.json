@@ -1,0 +1,12 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Id": "goldendict-popup-autoclose",
+        "Name": "GoldenDict popup auto-close",
+        "Description": "Closes GoldenDict-ng's unpinned lookup popup when another app gets focus",
+        "Version": "1.0",
+        "License": "MIT"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}
