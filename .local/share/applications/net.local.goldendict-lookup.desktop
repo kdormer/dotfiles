@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=GoldenDict: look up selected text
+Exec=sh -c 'goldendict -s "$(wl-paste -p -n)"'
+Icon=goldendict
+NoDisplay=true
+StartupNotify=false
+X-KDE-GlobalAccel-CommandShortcut=true
